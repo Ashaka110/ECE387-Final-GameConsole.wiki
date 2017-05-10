@@ -1,19 +1,19 @@
-[Introduction](https://github.com/MelissaBruno/arduino_glove_car/wiki/)
+[Introduction](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 
-[Components](https://github.com/MelissaBruno/arduino_glove_car/wiki/Components)
+[Components](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 
-[RGB Matrix](https://github.com/MelissaBruno/arduino_glove_car/wiki/The-Circuit)
+[RGB Matrix](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 
-[The Controller](https://github.com/MelissaBruno/arduino_glove_car/wiki/Testing)
+[The Controller](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 
 **The Games**
 
-* [Tetris](https://github.com/MelissaBruno/arduino_glove_car/wiki/VirtualWire-Library)
+* [Tetris](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Tetris)
 
-* [Tic Tac Toe](https://github.com/MelissaBruno/arduino_glove_car/wiki/Transmitter-Source)
+* [Tic Tac Toe](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Tic-Tac-Toe)
 
-* [Space Invaders](https://github.com/MelissaBruno/arduino_glove_car/wiki/Control-Library)
+* [Space Invaders](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 
-* [Pac Man](https://github.com/MelissaBruno/arduino_glove_car/wiki/Receiver-Source)
+* [Pac Man](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 
-[Resources](https://github.com/MelissaBruno/arduino_glove_car/wiki/Resources)
+[Resources](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)

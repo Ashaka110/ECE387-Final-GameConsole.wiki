@@ -7,6 +7,7 @@
 [The Controller](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/The-Controller)
 
 **The Games**
+* [Menu](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Menu)
 
 * [Tetris](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Tetris)
 

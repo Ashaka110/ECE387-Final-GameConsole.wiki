@@ -1,1 +1,1 @@
-s
+For AVR programming: https://www.amazon.com/AVR-Programming-Learning-Software-Hardware/dp/1449355781/ref=sr_1_1?ie=UTF8&qid=1494435954&sr=8-1&keywords=make+avr

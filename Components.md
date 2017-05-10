@@ -4,9 +4,9 @@ Conponents:
 
 -Arduino
 
--32x32 RGB matrix
+-32x32 RGB matrix  (https://www.adafruit.com/product/1484)
 
--LSM9DS1  9 DOF sensor
+-LSM9DS1  9 DOF sensor  (https://www.adafruit.com/product/3387)
 
 -ATMega328p  AVR chip
 

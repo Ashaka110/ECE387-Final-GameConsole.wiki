@@ -12,7 +12,7 @@
 
 * [Tic Tac Toe](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Tic-Tac-Toe)
 
-* [Space Invaders](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
+* [Space Invaders](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Space-Invaders)
 
 * [Pac Man](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 

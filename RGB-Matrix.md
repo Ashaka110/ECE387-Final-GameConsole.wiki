@@ -1,1 +1,1 @@
-ss
+For more information on setting up the martix, see: https://learn.adafruit.com/32x16-32x32-rgb-led-matrix

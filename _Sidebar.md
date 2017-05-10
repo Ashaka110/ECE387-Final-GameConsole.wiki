@@ -1,10 +1,10 @@
-[Introduction](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
+[Introduction](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Introduction)
 
-[Components](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
+[Components](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Components)
 
-[RGB Matrix](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
+[RGB Matrix](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/RGB-Matrix)
 
-[The Controller](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
+[The Controller](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/The-Controller)
 
 **The Games**
 
@@ -16,4 +16,4 @@
 
 * [Pac Man](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
 
-[Resources](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Pacman)
+[Resources](https://github.com/Ashaka110/ECE387-Final-GameConsole/wiki/Resorces)
